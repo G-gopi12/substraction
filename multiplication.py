@@ -1,3 +1,4 @@
-a=10
-b=2
-print(a*b)
+a=int(input("enter a number"))
+b=int(input("enter a number"))
+multiplication=a*b
+print(multiplication)
